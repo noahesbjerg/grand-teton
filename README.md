@@ -13,3 +13,11 @@ Start above Jenny Lake and follow either fork at the sign. Find all six stops, s
 The game uses Three.js and requires WebGL 2. If the walk feels slow, try Low graphics in the Park menu. For offline play, [download index.html](https://raw.githubusercontent.com/noahesbjerg/grand-teton/main/index.html) and open the saved file in your browser.
 
 This is a fictional interpretation of Grand Teton National Park. The trails and distances are for gameplay only.
+
+## License
+
+Copyright © 2026 Noah Toftegaard Larsen. All rights reserved.
+
+You can play for free, save a copy for personal offline play, share screenshots, and monetize gameplay videos and streams. Please ask permission before redistributing, rehosting, or selling the game. See the [Grand Teton Game License](LICENSE) for the full terms.
+
+Three.js has its own MIT license, included in `index.html`.
